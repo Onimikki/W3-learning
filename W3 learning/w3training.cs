@@ -39,8 +39,8 @@ namespace W3_learning
 			const int kun500 = 500; //This value will ALWAYS be 500, and cannot be rewritten.
 									//kun500 = 10; //error
 			Console.WriteLine(kun500);
-		
-			
+
+			Console.WriteLine("test af ny opdatering til git");
 		}
 
 	}
